@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Complete Todo List</title>
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            padding: 20px;
+        }
+        input{
+            font-size: 18px;
+            padding: 5px;
+            width: 250px;
+            border: 2px solid black;
+        }
+        button{
+            font-size: 16px;
+            padding: 5px 10px;
+            margin-left: 5px;
+            border: 2px solid black;
+            cursor: pointer;
+            color: black;
+        }
+        #add-btn {
+            background-color: lightblue; 
+        }
+        #update-btn {
+            background-color: orange;
+        }
+        #delete-all-btn {
+            background-color: pink;
+        } 
+        button:hover { opacity: 0.8; 
+        }
+        .todolist{
+            border: 1px solid black;
+            padding: 10px;
+            margin-top: 10px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .done{
+            background-color:  slateblue;
+            text-decoration: line-through;
+        }
+        .todo-text{
+            flex-grow: 1;
+            margin-right: 10px;
+        }
+    </style>
+</head>
+<body>
+    <h2>My Todo List</h2>
+    <input type="text" id="my-todo-input" placeholder="Enter task">
+    <button id="add-btn" onclick="addNewTodo()">Add</button>
+    <button id="update-btn" onclick="updateExistingTodo()">Update</button>
+    <button id="delete-all-btn" onclick="clearAllTodos()">Delete All</button>
+    <div id="todo-container"></div>
+    <script type="module" src="app.js"></script>
+</body>
+</html>
